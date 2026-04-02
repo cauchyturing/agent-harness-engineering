@@ -1,4 +1,4 @@
-# We reverse-engineered a 512K-line agentic codebase. Here are the 91 patterns that actually matter.
+# We reverse-engineered a 512K-line CC codebase. Here are the 91 patterns that actually matter.
 
 > **tl;dr** — I used 8 AI agents to systematically analyze a production agentic codebase (512K lines, ~1890 files, millions of sessions). I distilled everything into **91 battle-tested patterns** across 9 domains, with the **anti-patterns that actually caused production incidents**. Every pattern includes implementation-ready pseudocode. This is the engineering playbook I wish existed when I started building agents.
 
